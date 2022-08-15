@@ -14,7 +14,6 @@ func _physics_process(delta):
 	if $RayCastWall.is_colliding():
 		scale.x = -scale.x
 		velocity.x = -velocity.x
-		print(scale, velocity)
 
 	velocity.y = clamp(velocity.y, -INF, GlobalData.MAX_FALL_SPEED)
 	move_and_slide(velocity, Vector2.UP)

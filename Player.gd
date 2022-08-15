@@ -67,5 +67,4 @@ func _physics_process(delta):
 	# snap needs to be ZERO when jumping
 
 	# print($AnimationPlayer.current_animation, ", ", $AnimationTree.get("parameters/walk_speed/scale"))
-	# warning-ignore:return_value_discarded
 	move_and_slide(velocity, Vector2.UP)
