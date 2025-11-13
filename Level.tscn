@@ -303,9 +303,5 @@ scale = Vector2( 2, 2 )
 transform = Transform2D( 2, 0, 0, 2, 0, 0 )
 
 [node name="GUI" parent="UIZIndexLayer" instance=ExtResource( 6 )]
-anchor_left = 1.0
-anchor_top = 1.0
-margin_left = -1024.0
-margin_top = -600.0
-margin_right = -98.0
-margin_bottom = -500.0
+anchor_right = 0.0
+anchor_bottom = 0.0
